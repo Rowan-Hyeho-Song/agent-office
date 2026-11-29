@@ -43,7 +43,7 @@ describe('the library: folder order and notes (docs-ui.md, #706)', () => {
   })
   it('the three projects carry a short note; an unknown repo and the private folder none', () => {
     expect(projectNote({ repo: 'o/agent-office', label: 'agent-office' })).toBe('이 사무실')
-    expect(projectNote({ repo: 'o/rowansong.dev', label: 'rowansong.dev' })).toBe('책상 방')
+    expect(projectNote({ repo: 'o/rowansong.dev', label: 'rowansong.dev' })).toBe('포트폴리오 사이트')
     expect(projectNote({ repo: 'o/jank-lab', label: 'jank-lab' })).toBe('성능 실험실')
     expect(projectNote({ repo: 'o/other', label: 'other' })).toBeNull()
     expect(projectNote({ repo: null, label: 'jank-lab' })).toBeNull()
