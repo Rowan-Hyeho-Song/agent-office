@@ -198,7 +198,7 @@ export function groupLibrary(metas: DocMeta[]): DocFolder[] {
 /** #706 (docs-ui.md): a few words after a folder's name, so a first-time visitor knows what each project is */
 export const PROJECT_NOTES: Readonly<Record<string, string>> = {
   'agent-office': '이 사무실',
-  'rowansong.dev': '책상 방',
+  'rowansong.dev': '포트폴리오 사이트',
   'jank-lab': '성능 실험실',
 }
 export const projectNote = (folder: Pick<DocFolder, 'repo' | 'label' | 'hidden'>): string | null =>
